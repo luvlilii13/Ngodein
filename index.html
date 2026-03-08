@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngodein - Master Digital Skills</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .bg-main {
+        background: radial-gradient(
+          circle at top right,
+          #d0e4fd,
+          #ffffff,
+          #d7e5f8
+        );
+      }
+      .font-logo {
+        font-family: "Montserrat Alternates", sans-serif;
+      }
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee 25s linear infinite;
+      }
+      .marquee-container {
+        overflow: hidden;
+        width: 100%;
+        white-space: nowrap;
+        position: relative;
+      }
+    </style>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  </head>
+  <body class="bg-main min-h-screen text-slate-900">
+    <!-- navbar -->
+    <header
+      class="sticky top-0 z-50 backdrop-blur-md flex items-center justify-between px-6 md:px-12 py-6 shadow-sm"
+    >
+      <div
+        class="text-4xl font-extrabold text-blue-700 font-logo tracking-wider"
+      >
+        Ngodein
+      </div>
+
+      <button
+        id="menu-btn"
+        class="block md:hidden text-slate-600 focus:outline-none"
+      >
+        <i class="ph-bold ph-list text-3xl"></i>
+      </button>
+
+      <nav id="navbar" class="hidden md:block">
+        <ul class="flex space-x-8 text-slate-600 font-medium">
+          <li>
+            <a href="#bootcamps" class="hover:text-blue-600 transition duration-500"
+              >Bootcamps</a
+            >
+          </li>
+          <li>
+            <a href="#business" class="hover:text-blue-600 transition duration-500"
+              >Business Solution</a
+            >
+          </li>
+          <li>
+            <a href="#support" class="hover:text-blue-600 transition duration-500"
+              >Support</a
+            >
+          </li>
+          <li>
+            <a href="#blog" class="hover:text-blue-600 transition duration-500">Blog</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-contact hidden md:block">
+        <a
+          href="#contact"
+          class="font-bold flex items-center hover:text-blue-700 transition duration-500"
+        >
+          Contact Us <span class="ml-1 text-lg">↗</span>
+        </a>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden absolute top-full left-0 w-full bg-white border-b border-slate-100 shadow-xl flex-col p-6 space-y-4 md:hidden"
+      >
+        <a href="#bootcamps" class="font-medium text-slate-600 hover:text-blue-600 transition duration-500">Bootcamps</a>
+        <a href="#business" class="font-medium text-slate-600 hover:text-blue-600 transition duration-500"
+          >Business Solution</a
+        >
+        <a href="#support" class="font-medium text-slate-600 hover:text-blue-600 transition duration-500">Support</a>
+        <a href="#blog" class="font-medium text-slate-600 hover:text-blue-600 transition duration-500">Blog</a>
+        <hr />
+        <a href="#contact" class="font-bold text-blue-700">Contact Us ↗</a>
+      </div>
+    </header>
+    <!-- navbar end -->
+
+    <!-- hero -->
+    <section id="hero" class="h-screen w-full flex justify-center items-center">
+      <div class="text-center">
+        <h1
+          class="font-bold text-slate-800 text-6xl max-md:text-5xl max-sm:text-4xl mb-3"
+        >
+          Smart Investment Solutions
+        </h1>
+        <p
+          class="text-lg max-sm:text-base mb-7 max-w-2xl mx-auto leading-relaxed"
+        >
+          Master today's most in-demand digital and AI skills with industry
+          leaders, get personalized mentorship, and access a community rich in
+          career opportunities!
+        </p>
+        <a
+          href="#"
+          class="text-white bg-blue-600 text-lg max-sm:text-base py-3 px-8 rounded-xl shadow-md hover:bg-blue-300 transition-all"
+          >Get Started</a
+        >
+      </div>
+    </section>
+    <!-- hero end -->
+
+    <!-- proud -->
+    <section class="py-20 bg-white">
+      <h2
+        class="text-slate-800 text-center font-bold text-3xl mb-16 px-4 max-w-4xl mx-auto leading-snug"
+      >
+        We are Proud to Help Thousands of Our Students Land Jobs at Top
+        Companies
+      </h2>
+
+      <div class="marquee-container">
+        <div class="animate-marquee flex items-center">
+          <div class="flex items-center space-x-20 px-10">
+            <img
+              src="img/gojek.png"
+              class="h-10 transition duration-300"
+              alt="Gojek"
+            />
+            <img
+              src="img/grab.png"
+              class="h-10 transition duration-300"
+              alt="Grab"
+            />
+            <img
+              src="img/shopee.jpg"
+              class="h-10 transition duration-300"
+              alt="Shopee"
+            />
+            <img
+              src="img/traveloka.png"
+              class="h-10 transition duration-300"
+              alt="Traveloka"
+            />
+          </div>
+
+          <div class="flex items-center space-x-20 px-10">
+            <img
+              src="img/gojek.png"
+              class="h-10 transition duration-300"
+              alt="Gojek"
+            />
+            <img
+              src="img/grab.png"
+              class="h-10 transition duration-300"
+              alt="Grab"
+            />
+            <img
+              src="img/shopee.jpg"
+              class="h-10 transition duration-300"
+              alt="Shopee"
+            />
+            <img
+              src="img/traveloka.png"
+              class="h-10 transition duration-300"
+              alt="Traveloka"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- proud end -->
+
+    <!-- bootcamps -->
+    <section id="bootcamps" class="py-20 px-12">
+      <h2 class="text-center text-3xl font-extrabold mb-12 text-slate-700">
+        Explore Our Programs
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        <!-- data analist -->
+        <div
+          class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between"
+        >
+          <div>
+            <div
+              class="bg-blue-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-white text-3xl shadow-lg shadow-blue-200"
+            >
+              <i class="ph-bold ph-chart-pie"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Data Analytics</h3>
+            <p class="text-slate-500 text-sm mb-4">
+              Live Program • 4 or 7 Months
+            </p>
+            <span
+              class="bg-purple-100 text-purple-700 text-xs font-bold px-3 py-1 rounded-full border border-purple-200"
+              >AI for Data Analyst ✨</span
+            >
+
+            <ul class="mt-8 space-y-4 text-slate-600">
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Understand & solve business problems using data</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Explore AI tools through hands-on projects</span
+                >
+              </li>
+            </ul>
+          </div>
+          <button
+            class="w-full mt-10 bg-slate-900 text-white py-4 rounded-2xl font-bold hover:bg-blue-700 transition-colors"
+          >
+            Full Program
+          </button>
+        </div>
+
+        <!-- Digital Marketing -->
+        <div
+          class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between"
+        >
+          <div>
+            <div
+              class="bg-pink-500 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-white text-3xl shadow-lg shadow-pink-200"
+            >
+              <i class="ph-bold ph-megaphone"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Digital Marketing</h3>
+            <p class="text-slate-500 text-sm mb-4">
+              Live Program • 4 or 7 Months
+            </p>
+            <span
+              class="bg-pink-100 text-pink-700 text-xs font-bold px-3 py-1 rounded-full border border-pink-200 italic"
+              >NEW: 2026 Curriculum Update</span
+            >
+
+            <ul class="mt-8 space-y-4 text-slate-600">
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Mastering Meta & Google Ads strategy</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Create high-converting content with AI tools</span
+                >
+              </li>
+            </ul>
+          </div>
+          <button
+            class="w-full mt-10 bg-slate-900 text-white py-4 rounded-2xl font-bold hover:bg-pink-600 transition-colors"
+          >
+            Full Program
+          </button>
+        </div>
+
+        <!-- Software Engineering -->
+        <div
+          class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between"
+        >
+          <div>
+            <div
+              class="bg-indigo-600 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-white text-3xl shadow-lg shadow-indigo-200"
+            >
+              <i class="ph-bold ph-code"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Software Engineering</h3>
+            <p class="text-slate-500 text-sm mb-4">
+              Live Program • 6 or 9 Months
+            </p>
+            <span
+              class="bg-indigo-100 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full border border-indigo-200"
+              >Most Popular 🔥</span
+            >
+
+            <ul class="mt-8 space-y-4 text-slate-600">
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Build scalable full-stack web applications</span
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <i class="ph-bold ph-check-circle text-green-500 text-xl"></i>
+                <span class="text-sm"
+                  >Advanced system design & data structure</span
+                >
+              </li>
+            </ul>
+          </div>
+          <button
+            class="w-full mt-10 bg-slate-900 text-white py-4 rounded-2xl font-bold hover:bg-indigo-700 transition-colors"
+          >
+            Full Program
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- bootcamps end -->
+
+    <!-- business -->
+    <section id="business" class="py-24 px-12">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <h2 class="text-5xl text-slate-900 font-extrabold leading-tight mb-8">
+            Build a Future-Ready Team with Corporate Training
+          </h2>
+
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check text-blue-600 text-xl"></i>
+              <span>Leverage AI for Real-Time Performance Optimization</span>
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check text-blue-600 text-xl"></i>
+              <span
+                >Sharpen Critical Skills Through Targeted Training
+                Programs</span
+              >
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check text-blue-600 text-xl"></i>
+              <span
+                >Measure ROI and Track Skill Development with Precision</span
+              >
+            </li>
+          </ul>
+
+          <a
+            href="#"
+            class="inline-block bg-blue-600 text-white font-bold py-4 px-8 rounded-lg shadow-md hover:bg-blue-300 transition-all"
+          >
+            BOOK MY CONSULTATION
+          </a>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+              alt="Corporate Training"
+              class="w-full h-auto"
+            />
+
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="bg-white/90 p-6 rounded-full shadow-xl cursor-pointer hover:scale-110 transition-transform"
+              >
+                <i class="ph-fill ph-play text-blue-700 text-4xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="py-20 px-12">
+        <div class="text-center mb-16">
+          <h2
+            class="text-4xl max-w-4xl mx-auto font-extrabold text-[#1D2939] mb-4 tracking-tight"
+          >
+            Tailored Corporate Training Programs and Curriculum Based on Your
+            Needs
+          </h2>
+          <p class="text-slate-500">
+            Feel free to curate the modules, preferred language, training
+            duration, and location!
+          </p>
+        </div>
+
+        <!-- Data Academy -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-7xl mx-auto">
+          <div
+            class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 flex flex-col"
+          >
+            <div class="bg-blue-600 p-8 flex justify-center">
+              <i class="ph-bold ph-chart-line-up text-white text-5xl"></i>
+            </div>
+            <div class="p-6 flex-grow">
+              <h3 class="font-bold text-xl mb-6 text-[#1D2939]">
+                Data Academy
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Strategic Business
+                  Problem Solving
+                </li>
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Advanced Excel for
+                  Business
+                </li>
+              </ul>
+            </div>
+            <div class="p-6 pt-0">
+              <button
+                class="w-full bg-blue-600 py-3 font-bold rounded-md text-white hover:bg-blue-300"
+              >
+                LEARN MORE
+              </button>
+            </div>
+          </div>
+
+          <!-- Generative AI Academy -->
+          <div
+            class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 flex flex-col"
+          >
+            <div class="bg-teal-500 p-8 flex justify-center">
+              <i class="ph-bold ph-head-circuit text-white text-5xl"></i>
+            </div>
+            <div class="p-6 flex-grow">
+              <h3 class="font-bold text-xl mb-6 text-[#1D2939]">
+                Generative AI Academy
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Mastering Prompting
+                  Techniques
+                </li>
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Data-Driven
+                  Decision-Making with AI
+                </li>
+              </ul>
+            </div>
+            <div class="p-6 pt-0">
+              <button
+                class="w-full bg-teal-500 py-3 font-bold rounded-md text-white hover:bg-teal-200"
+              >
+                LEARN MORE
+              </button>
+            </div>
+          </div>
+
+          <!-- Tech Academy -->
+          <div
+            class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 flex flex-col"
+          >
+            <div class="bg-indigo-700 p-8 flex justify-center">
+              <i class="ph-bold ph-code text-white text-5xl"></i>
+            </div>
+            <div class="p-6 flex-grow">
+              <h3 class="font-bold text-xl mb-6 text-[#1D2939]">
+                Tech Academy
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i>
+                  Innovative Product Ideation & Research
+                </li>
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Agile Product
+                  Development Lifecycle
+                </li>
+              </ul>
+            </div>
+            <div class="p-6 pt-0">
+              <button
+                class="w-full bg-indigo-700 py-3 font-bold rounded-md text-white hover:bg-indigo-300"
+              >
+                LEARN MORE
+              </button>
+            </div>
+          </div>
+
+          <!-- Marketing Academy -->
+          <div
+            class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 flex flex-col"
+          >
+            <div class="bg-pink-500 p-8 flex justify-center">
+              <i class="ph-bold ph-megaphone text-white text-5xl"></i>
+            </div>
+            <div class="p-6 flex-grow">
+              <h3 class="font-bold text-xl mb-6 text-[#1D2939]">
+                Marketing Academy
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Performance and
+                  Budget Strategies
+                </li>
+                <li class="flex gap-2">
+                  <i class="ph ph-check text-blue-500"></i> Data-Driven
+                  Marketing Analytics
+                </li>
+              </ul>
+            </div>
+            <div class="p-6 pt-0">
+              <button
+                class="w-full bg-pink-500 py-3 font-bold rounded-md text-white hover:bg-pink-200"
+              >
+                LEARN MORE
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- business end -->
+
+    <!-- blog -->
+    <section id="blog" class="py-24 px-12">
+      <div class="text-center mb-10">
+        <h2
+          class="text-5xl max-w-2xl mx-auto font-extrabold text-[#1D2939] mb-4 tracking-tight"
+        >
+          Our Complete Solutions to Support Your Digital Transformation
+        </h2>
+      </div>
+
+      <div
+        class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <h2 class="text-4xl text-slate-900 font-extrabold leading-tight mb-8">
+            Costumizable Training
+          </h2>
+
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span
+                ><b>Flexible Formats</b> - Choose hybrid, online, or offline
+                training to fit your team's schedule.</span
+              >
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span>
+                <b>Personalized for All Levels</b> - Agile-focused corporate
+                training adapts to your team's different seniority levels and
+                industry needs.
+              </span>
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span
+                ><b>AI Proficiency Quiz</b> - Participants assess their skills
+                before training, ensuring relevant and targeted learning.</span
+              >
+            </li>
+          </ul>
+
+          <a
+            href="#"
+            class="text-slate-700 font-bold py-4 px-8 hover:text-blue-600 transition-all"
+          >
+            Learn more about AI Proficiency Test
+            <i
+              class="ph-bold ph-arrow-right mt-50 text-xl hover:text-blue-600 transition-all"
+            ></i>
+          </a>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl text-slate-700">
+            <img
+              src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Corporate Training"
+              class="w-full h-auto"
+            />
+
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="bg-white/90 p-6 rounded-full shadow-xl cursor-pointer hover:scale-110 transition-transform"
+              >
+                <i class="ph-fill ph-play text-blue-700 text-4xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center py-20 px-1"
+      >
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl text-slate-700">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1663047091392-425566f3ea56?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fG1lZXRpbmd8ZW58MHx8MHx8fDA%3D"
+              alt="Corporate Training"
+              class="w-full h-auto"
+            />
+
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="bg-white/90 p-6 rounded-full shadow-xl cursor-pointer hover:scale-110 transition-transform"
+              >
+                <i class="ph-fill ph-play text-blue-700 text-4xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-4xl text-slate-900 font-extrabold leading-tight mb-6">
+            Expert Guidance
+          </h2>
+
+          <ul class="space-y-4 mb-10">
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span
+                ><b>Industry-Specific Instructors</b> - Gain practical insights
+                from professionals with 7+ years of experience in your
+                field.</span
+              >
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span>
+                <b>Expert Coaches</b> - Industry mentors provide ongoing
+                guidance throughout the training.
+              </span>
+            </li>
+            <li class="flex items-center text-slate-700 gap-3">
+              <i class="ph-bold ph-check-circle text-blue-600 text-2xl"></i>
+              <span
+                ><b>24/7 AI Coach</b> - ngode.in's AI-powered assistant supports
+                learning anytime, anywhere.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- blog end -->
+
+    <!-- footer -->
+    <footer class="bg-white text-slate-700 py-20 px-12 mt-10">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div class="space-y-6">
+          <!-- logo -->
+          <div
+            class="text-4xl font-logo font-extrabold text-blue-700 font-logo tracking-wider"
+          >
+            Ngodein
+          </div>
+          <!-- logo end -->
+
+          <!-- social media -->
+          <div class="flex gap-4 text-3xl">
+            <a href="#" class="hover:text-blue-400 transition"
+              ><i class="ph ph-instagram-logo"></i
+            ></a>
+            <a href="#" class="hover:text-blue-400 transition"
+              ><i class="ph ph-linkedin-logo"></i
+            ></a>
+            <a href="#" class="hover:text-blue-400 transition"
+              ><i class="ph ph-youtube-logo"></i
+            ></a>
+            <a href="#" class="hover:text-blue-400 transition"
+              ><i class="ph ph-tiktok-logo"></i
+            ></a>
+          </div>
+          <!-- social media end -->
+        </div>
+
+        <!-- about -->
+        <div>
+          <h4 class="font-bold text-2xl mb-4">About</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li><a href="#" class="hover:text-blue-600 transition">FAQ</a></li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition">Career</a>
+            </li>
+            <li><a href="#" class="hover:text-blue-600 transition">Blog</a></li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >NgodeinPedia</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- about end -->
+
+        <!-- business -->
+        <div>
+          <h4 class="font-bold text-2xl mb-4">Business</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >For Business</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >BNSP Certifications</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >Short Courses</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- business end -->
+
+        <!-- program -->
+        <div>
+          <h4 class="font-bold text-2xl mb-4">Programs</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >Data Analytics</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >Digital Marketing</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-blue-600 transition"
+                >Software Engineering</a
+              >
+            </li>
+          </ul>
+        </div>
+        <!-- program end -->
+
+        <!-- jendela whatsapp -->
+        <!-- <a
+          href="https://wa.me/yournumber"
+          class="fixed bottom-3 right-8 bg-slate-500 text-white px-6 py-3 rounded-full shadow-2xl flex items-center gap-3 hover:scale-105 transition-transform z-[100]"
+        >
+          <i class="ph-fill ph-whatsapp-logo text-2xl text-green-400"></i>
+          <span class="font-bold">Talk to Us</span>
+        </a> -->
+      </div>
+      <!-- jendela whatsapp end -->
+
+      <!-- copyright -->
+      <div
+        class="max-w-7xl mx-auto border-t border-slate-200 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500"
+      >
+        <p>© 2026 PT Ngodein Cinta Edukasi. All Rights Reserved.</p>
+        <div class="flex gap-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-blue-600">Privacy Policy</a>
+          <a href="#" class="hover:text-blue-600">Terms of Service</a>
+        </div>
+      </div>
+      <!-- copyright end -->
+    </footer>
+    <!-- footer end -->
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex"); // Pakai flex supaya link-nya berjejer ke bawah
+      });
+    </script>
+  </body>
+</html>
